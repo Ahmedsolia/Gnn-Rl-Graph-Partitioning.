@@ -173,6 +173,4 @@ Full tables, ablations and figures are in the report.
 
 - Libraries: PyTorch, PyTorch Geometric (GNN layers), Gymnasium (environment API), NetworkX
   (generators, Kernighan–Lin bisection), SciPy (eigen-solvers, statistics).
-- The project scaffold (code structure, environment, PPO, baselines, evaluation and plotting) was
-  generated with the help of an AI coding assistant (Claude Code) and then run, checked and modified
-  by the team. *Edit this statement to describe exactly what you changed yourselves.*
+- AI assistance: _to be written by the author._
